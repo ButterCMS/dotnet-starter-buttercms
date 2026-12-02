@@ -49,6 +49,13 @@ Our starter app can be deployed to Heroku with the click of a button:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ButterCMS/dotnet-starter-buttercms&env%5ButterCMSAPIKey%5D=check%20https://buttercms.com/settings)
 
+#### Vercel
+
+The live demo runs on Vercel, built from the `Dockerfile` and `vercel.json` in this repository. It needs these environment variables:
+
+- `ButterCMSAPIKey`: your ButterCMS API token
+- `ButterCMSPreview`: optional, `false` hides draft content
+
 ### 5.) Previewing and Draft Changes
 
 By default, your starter project is set up to allow previewing of draft changes saved in your ButterCMS.com account. To disable this functionality, set `ButterCMSPreview` value to `false` in your environment variables or `appsettings.json`. Note that a value set in your environment variables takes precedence over `appsettings.json`.
